@@ -35,6 +35,9 @@
     },
     "react-media-player": {
       "optional": true
+    },
+    "react-redux": {
+      "optional": true
     }
   },
   "dependencies": {
